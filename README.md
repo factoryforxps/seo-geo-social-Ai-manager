@@ -24,6 +24,19 @@
 
 - 按价值梯队在 40 个平台搭建海外 profile 矩阵；以单一主数据为准统一 NAP；收集已验证主页 URL，生成官网 `sameAs` 补丁建议；产出状态追踪表与后续待办清单，提醒客户补齐剩余 GEO/SEO。
 
+## 🔄 Workflow / 工作流
+
+```mermaid
+flowchart LR
+  A[Brand info pack<br/>品牌信息包] --> B[Discover & assess<br/>发现 / 评估平台]
+  B --> C[Complete Tier 1 to 4<br/>完善账号资料]
+  C --> D{Captcha / 2FA<br/>验证拦截?}
+  D -- Yes --> H[Human takeover<br/>人工接管]
+  D -- No --> E[Verify public profile<br/>验证主页]
+  E --> F[Tracker + sameAs patch<br/>追踪表 + 补丁建议]
+  F --> G[Follow-up checklist<br/>待办清单]
+```
+
 ## 📦 Prerequisites / 运行前自备三样
 
 1. **A Google / Gmail account** — used to sign up across platforms (credentials stay in the browser/password manager, never written to files).
