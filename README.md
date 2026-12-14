@@ -2,6 +2,11 @@
 
 **Overseas Social Media · GEO · SEO AI Manager** — 海外社媒 GEO SEO AI 管理
 
+![License](https://img.shields.io/badge/License-NC--ND--no-redistribution-blue)
+![Release](https://img.shields.io/github/v/release/factoryforxps/seo-geo-social-Ai-manager)
+![Top language](https://img.shields.io/github/languages/top/factoryforxps/seo-geo-social-Ai-manager)
+![Stars](https://img.shields.io/github/stars/factoryforxps/seo-geo-social-Ai-manager)
+
 > Drives the **Ego Lite browser** to discover, assess, create/complete, verify, and maintain overseas social media and backlink profiles for off-page SEO, GEO entity consistency (NAP + `sameAs`), and a cross-linked social matrix.
 >
 > 驱动 **Ego Lite 浏览器**，对海外社媒与外链平台做发现、评估、创建/完善、验证与维护：站外 SEO 外链、GEO 实体一致性（NAP + `sameAs`）、社媒矩阵互链。
@@ -31,6 +36,24 @@
 
 ## 🚀 Quick start / 快速开始
 
+**Download / clone / 下载**
+
+```bash
+git clone https://github.com/factoryforxps/seo-geo-social-Ai-manager.git
+```
+
+**Install as a Skill / 作为 Skill 安装**
+
+1. Clone or download this repository.
+2. Copy the whole `seo-geo-social-Ai-manager/` folder into your Agent's skills directory, so that `SKILL.md` sits at the root of the folder.
+3. Fill `templates/brand-info-pack.md`, then let the Agent run the workflow in `SKILL.md`.
+
+1. 克隆或下载本仓库。
+2. 把整个 `seo-geo-social-Ai-manager/` 目录复制到 Agent 的 skills 目录，确保 `SKILL.md` 在该目录根下。
+3. 填写 `templates/brand-info-pack.md`，再按 `SKILL.md` 的流程执行。
+
+**Run order / 执行顺序**
+
 1. Fill the brand pack: `templates/brand-info-pack.md`.
 2. Confirm browser readiness and assess eligibility per platform; high-risk platforms are manual-only.
 3. Complete Tier 1 (Facebook, Instagram, YouTube, LinkedIn), then Tier 2 → 3 → 4.
@@ -41,15 +64,27 @@
 3. 先做第一梯队（FB / IG / YouTube / LinkedIn），再按二 → 三 → 四梯队推进。
 4. 收集已验证主页链接，填追踪表，产出 `sameAs` 补丁建议与待办清单。
 
+## 📊 Demo output / 演示成品
+
+See a ready-to-view result for a fictional brake-pad brand: tracker rows, a finished `sameAs` JSON-LD patch, and a follow-up checklist — [`examples/demo-output.md`](examples/demo-output.md).
+
+查看虚构刹车片品牌的可直接查看产出：追踪表、成品 `sameAs` 补丁、待办清单 —— [`examples/demo-output.md`](examples/demo-output.md)。
+
+## ❓ FAQ / 常见问题
+
+运行问题、合规边界、凭据管理、sameAs 回填条件、商用授权等，见 [`FAQ.md`](FAQ.md)。
+
 ## 📁 Structure / 目录结构
 
 ```
 seo-geo-social-Ai-manager/
 ├── SKILL.md                        # Agent behavior rules (English)
 ├── README.md                       # This file (EN + 中文)
+├── FAQ.md                           # Frequently asked questions (EN + 中文)
 ├── LICENSE                         # Usage terms: no commercial resale / redistribution
 ├── examples/
-│   └── example-brake-pad-brand.md  # One worked end-to-end example
+│   ├── example-brake-pad-brand.md  # One worked end-to-end example
+│   └── demo-output.md               # Ready-to-view tracker / sameAs patch / checklist
 ├── references/
 │   └── platforms.md                # 40-platform checklist by tier
 └── templates/
