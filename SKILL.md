@@ -1,6 +1,7 @@
 ---
 name: seo-geo-social-Ai-manager
-description: Overseas social-media GEO/SEO AI manager. Drives the Ego Lite browser to discover, assess, create/complete, verify, and maintain overseas social and backlink profiles for off-page SEO, GEO entity consistency (NAP + sameAs), and a cross-linked social matrix. Triggers on requests to build backlinks, register social accounts, build an entity/sameAs footprint, audit profile consistency, or run an overseas social matrix for a brand. The user supplies three things: a Google/Gmail account, the Ego Lite browser, and the target brand/company website info. The Skill produces a status tracker, a sameAs JSON-LD patch proposal, and a follow-up checklist. It does not post spam, does not fabricate missing fields, does not bypass CAPTCHA or platform terms, and does not auto-publish website schema without human approval.
+description: >-
+  Overseas social-media GEO/SEO AI manager. Drives the Ego Lite browser to discover, assess, create/complete, verify, and maintain overseas social and backlink profiles for off-page SEO, GEO entity consistency (NAP + sameAs), and a cross-linked social matrix. Triggers on requests to build backlinks, register social accounts, build an entity/sameAs footprint, audit profile consistency, or run an overseas social matrix for a brand. The user supplies three things: a Google/Gmail account, the Ego Lite browser, and the target brand/company website info. The Skill produces a status tracker, a sameAs JSON-LD patch proposal, and a follow-up checklist. It does not post spam, does not fabricate missing fields, does not bypass CAPTCHA or platform terms, and does not auto-publish website schema without human approval.
 license: CC-BY-NC-4.0
 metadata:
   version: "1.1.0"
