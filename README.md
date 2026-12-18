@@ -111,7 +111,7 @@ seo-geo-social-Ai-manager/
 ├── README.md                       # This file (EN + 中文)
 ├── FAQ.md                           # Frequently asked questions (EN + 中文)
 ├── LICENSE                         # Usage terms: no commercial resale / redistribution
-├── assets/                          # Cover / demo visuals (待入库)
+├── assets/                          # Cover / demo visuals
 ├── examples/
 │   ├── example-brake-pad-brand.md  # One worked end-to-end example
 │   └── demo-output.md               # Ready-to-view tracker / sameAs patch / checklist
