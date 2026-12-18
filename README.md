@@ -156,7 +156,7 @@ seo-geo-social-Ai-manager/
 ## 🛡 Compliance / 合规提醒
 
 - Follow each platform's terms; no bulk spam sign-ups, no fake engagement.
-- **No automated account creation, no automated login, no credential handling by the Agent**; sign-up, CAPTCHA, 2FA and publishing are done by the authorized human. 不自动注册、不自动登录、不代管密码；遇到验证码 / 2FA 立即转人工。
+- **No automated account creation, no automated login, no credential handling by the Agent**; sign-up, CAPTCHA, 2FA and publishing are done by the authorized human, who never pastes passwords/OTPs/recovery codes into chat. 不自动注册、不自动登录、不代管密码，也不索要或保存任何密码 / 验证码 / 恢复码；遇到验证码 / 2FA 立即转人工。
 - Q&A/community: value first, link only when relevant.
 - Do not bypass CAPTCHA or verification; mark blocked/skipped with a reason.
 - No passwords, recovery codes, OTP, cookies, or private data in any shared file.
