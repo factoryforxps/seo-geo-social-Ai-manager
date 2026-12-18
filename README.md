@@ -7,7 +7,7 @@
 ![Top language](https://img.shields.io/github/languages/top/factoryforxps/seo-geo-social-Ai-manager)
 ![Stars](https://img.shields.io/github/stars/factoryforxps/seo-geo-social-Ai-manager)
 
-![seo-geo-social-Ai-manager — overseas social matrix, NAP consistency, sameAs entity footprint](https://aka.doubaocdn.com/s/olYp2aC3WF)
+![seo-geo-social-Ai-manager — overseas social matrix, NAP consistency, sameAs entity footprint](assets/cover.jpg)
 
 > Drives the **Ego Lite browser** to discover, assess, create/complete, verify, and maintain overseas social media and backlink profiles for off-page SEO, GEO entity consistency (NAP + `sameAs`), and a cross-linked social matrix.
 >
