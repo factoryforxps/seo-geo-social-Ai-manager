@@ -7,6 +7,8 @@
 ![Top language](https://img.shields.io/github/languages/top/factoryforxps/seo-geo-social-Ai-manager)
 ![Stars](https://img.shields.io/github/stars/factoryforxps/seo-geo-social-Ai-manager)
 
+![seo-geo-social-Ai-manager — overseas social matrix, NAP consistency, sameAs entity footprint](https://aka.doubaocdn.com/s/olYp2aC3WF)
+
 > Drives the **Ego Lite browser** to discover, assess, create/complete, verify, and maintain overseas social media and backlink profiles for off-page SEO, GEO entity consistency (NAP + `sameAs`), and a cross-linked social matrix.
 >
 > 驱动 **Ego Lite 浏览器**，对海外社媒与外链平台做发现、评估、创建/完善、验证与维护：站外 SEO 外链、GEO 实体一致性（NAP + `sameAs`）、社媒矩阵互链。
@@ -49,7 +51,15 @@ flowchart LR
 
 ## 🚀 Quick start / 快速开始
 
-**Download / clone / 下载**
+### A. Skills CLI（市场收录后一键安装）
+
+```bash
+npx skills add factoryforxps/seo-geo-social-Ai-manager
+```
+
+> 若命令提示未找到该技能，说明尚未被市场索引；请改用下面的 B 方式手动安装。
+
+### B. Clone / download（兜底，任何环境可用）
 
 ```bash
 git clone https://github.com/factoryforxps/seo-geo-social-Ai-manager.git
@@ -83,6 +93,12 @@ See a ready-to-view result for a fictional brake-pad brand: tracker rows, a fini
 
 查看虚构刹车片品牌的可直接查看产出：追踪表、成品 `sameAs` 补丁、待办清单 —— [`examples/demo-output.md`](examples/demo-output.md)。
 
+## 🌐 Availability / 收录与获取
+
+- **当前分发**：GitHub 源码 + Release `v1.0.0`。未上架 skills.sh、其他海外 Agent 市场，也未上架国内智能体平台（扣子 / TRAE / 元器 / 文心 / 百炼等）。
+- **国内镜像**：Gitee / GitCode 镜像待同步，链接建立后回填于此；国内网络直连 GitHub 不稳定时，优先走镜像。
+- **安装口径**：A 方式依赖市场索引；未收录前以 B 方式（克隆 / 下载目录）为准。
+
 ## ❓ FAQ / 常见问题
 
 运行问题、合规边界、凭据管理、sameAs 回填条件、商用授权等，见 [`FAQ.md`](FAQ.md)。
@@ -95,6 +111,7 @@ seo-geo-social-Ai-manager/
 ├── README.md                       # This file (EN + 中文)
 ├── FAQ.md                           # Frequently asked questions (EN + 中文)
 ├── LICENSE                         # Usage terms: no commercial resale / redistribution
+├── assets/                          # Cover / demo visuals (待入库)
 ├── examples/
 │   ├── example-brake-pad-brand.md  # One worked end-to-end example
 │   └── demo-output.md               # Ready-to-view tracker / sameAs patch / checklist
