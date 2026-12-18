@@ -7,7 +7,7 @@
 - Name: seo-geo-social-Ai-manager
 - Author: factoryforxps (Mike, SAITE Friction — commercial vehicle brake parts exporter)
 - Repository: https://github.com/factoryforxps/seo-geo-social-Ai-manager
-- Version: 1.1.0
+- Version: 1.2.0
 - License: CC BY-NC 4.0 (free for own business use; no commercial resale without permission)
 - Price: free download
 - Language: English + Chinese (bilingual SKILL.md, README, FAQ)
@@ -34,7 +34,8 @@
 - 40 platform checklist in 4 tiers (Tier 1: Facebook, Instagram, YouTube, LinkedIn; Tier 2: B2B directories and local listings; Tier 3: content/video/image; Tier 4: Q&A/community/profiles).
 - Keeps NAP (name, address, phone, website) consistent from one master profile (brand.json).
 - Records only verified public profile URLs; generates a sameAs JSON-LD merge proposal (never auto-published).
-- Produces tracker.csv, sameas-patch.json and report.md via deterministic scripts.
+- Produces tracker.csv, sameas-patch.json, report.md and an offline HTML workbench (dashboard.html: KPI cards, tier progress bars, filterable 40-platform table, next actions, sameAs preview) via deterministic scripts.
+- dashboard.html is generated locally by build_dashboard.py: single file, data embedded, no CDN, no network request, no credentials.
 
 ## Core files
 
@@ -44,7 +45,7 @@
 - templates/sameas-jsonld.md — Organization JSON-LD template
 - templates/profile-tracker.csv — 40-row tracker
 - examples/demo-output.md — fictional brake-pad brand demo output
-- scripts/ — init_brand.py, update_status.py, check_profiles.py, merge_sameas.py, build_report.py, selftest.py
+- scripts/ — init_brand.py, update_status.py, check_profiles.py, merge_sameas.py, build_report.py, build_dashboard.py, selftest.py
 
 ## Safety & compliance boundaries
 

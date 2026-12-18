@@ -50,12 +50,16 @@
 
 ## 16. 自带的 `scripts/` 需要什么环境？会自动注册账号吗？
 
-不需要第三方依赖，Python 3.10+ 即可（`python scripts/selftest.py` 可离线跑 11 项自测）。脚本只做"记账、校验、合并"：建品牌项目、按状态机更新追踪表（`init_brand.py` / `update_status.py`）、检查主页可达性与官网链接 `rel`（`check_profiles.py`）、增量生成 `sameAs` 补丁建议（`merge_sameas.py`）、出报告（`build_report.py`）。
-**不会自动注册、不会自动登录、不会绕过验证码**；注册与验证始终由本人在浏览器中完成。项目文件夹（`brand.json`、`tracker.csv`、`history.log`）属私密工作数据，不要提交到公开仓库。
+不需要第三方依赖，Python 3.10+ 即可（`python scripts/selftest.py` 可离线跑 13 项自测）。脚本只做"记账、校验、合并、出报告"：建品牌项目、按状态机更新追踪表（`init_brand.py` / `update_status.py`）、检查主页可达性与官网链接 `rel`（`check_profiles.py`）、增量生成 `sameAs` 补丁建议（`merge_sameas.py`）、出报告（`build_report.py`）、**生成离线 HTML 工作台 `dashboard.html`（`build_dashboard.py`）**。
+**不会自动注册、不会自动登录、不会绕过验证码**；注册与验证始终由本人在浏览器中完成。项目文件夹（`brand.json`、`tracker.csv`、`history.log`、`dashboard.html`）属私密工作数据，不要提交到公开仓库。
 
 ## 12. 产出物有哪些？
 
-① 状态追踪表（CSV/表）；② `sameAs` JSON-LD 补丁建议；③ 后续 SEO/GEO 待办清单。
+① 状态追踪表（CSV/表）；② `sameAs` JSON-LD 补丁建议；③ Markdown 进度报告与后续 SEO/GEO 待办清单；④ **离线 HTML 工作台 `dashboard.html`**（`python scripts/build_dashboard.py projects/<slug>` 生成，双击打开：KPI 卡片、总进度与梯队进度、可搜索/筛选的 40 平台进度表、下一步待办、`sameAs` JSON 预览；单文件、无 CDN、不联网、数据内嵌）。
+
+## 12.1 工作台 HTML 会上传数据吗？能分享给别人吗？
+
+不会上传：页面是本地生成的单个 HTML，所有数据内嵌，无外部请求。但它包含品牌与项目进度信息（不含任何密码/验证码），属私密工作文件——不要部署到公网、不要提交进公开仓库；更新 `tracker.csv` 后重新运行 `build_dashboard.py` 即可刷新。
 
 ## 13. 平台规则会变化吗？
 

@@ -322,5 +322,39 @@ class BuildReportTests(unittest.TestCase):
             self.assertNotIn("Password", text)
 
 
+class BuildDashboardTests(unittest.TestCase):
+    def test_dashboard_renders_embedded_data(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            project = make_project(tmp)
+            advance_to_verified(project, "facebook", "https://www.facebook.com/acme")
+            run("update_status.py", project, "--platform", "linkedin", "--status", "ELIGIBILITY_CHECKED")
+            run("update_status.py", project, "--platform", "linkedin", "--status", "MANUAL_REQUIRED",
+                "--next-action", "human creates company page")
+            res = run("build_dashboard.py", project, "--now", "2026-12-18T12:00:00Z")
+            self.assertIn("OK  dashboard", res.stdout)
+            self.assertIn("40 platforms", res.stdout)
+            html = open(os.path.join(project, "dashboard.html"), encoding="utf-8").read()
+            self.assertIn("<title>GEO 工作台 · Acme Brake</title>", html)
+            self.assertIn('id="dashboard-data"', html)
+            self.assertIn("https://www.facebook.com/acme", html)
+            self.assertIn("human creates company page", html)
+            self.assertIn("补全品牌资料", html)
+            self.assertIn("2026-12-18T12:00:00Z", html)
+            self.assertNotIn("https://cdn", html)  # offline, no external assets
+            self.assertNotIn("http://", html.replace("http://www.w3.org", ""))
+
+    def test_dashboard_escapes_script_breakout_and_supports_out(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            project = make_project(tmp)
+            run("update_status.py", project, "--platform", "linkedin", "--status", "ELIGIBILITY_CHECKED")
+            run("update_status.py", project, "--platform", "linkedin", "--status", "MANUAL_REQUIRED",
+                "--next-action", "</script><script>alert(1)</script>")
+            out = os.path.join(tmp, "out", "wb.html")
+            run("build_dashboard.py", project, "--out", out)
+            html = open(out, encoding="utf-8").read()
+            self.assertNotIn("</script><script>alert(1)</script>", html)
+            self.assertIn("\\u003c/script\\u003e", html)
+
+
 if __name__ == "__main__":
     unittest.main()

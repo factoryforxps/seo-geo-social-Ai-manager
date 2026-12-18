@@ -9,7 +9,7 @@ import re
 import tempfile
 from datetime import datetime, timezone
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 
 TRACKER_FIELDS = [
     "tier",
