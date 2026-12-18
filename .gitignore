@@ -1,0 +1,7 @@
+# Private brand working folders created by scripts/init_brand.py
+projects/
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
