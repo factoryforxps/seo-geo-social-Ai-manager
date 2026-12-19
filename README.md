@@ -6,6 +6,7 @@
 ![Release](https://img.shields.io/github/v/release/factoryforxps/seo-geo-social-Ai-manager)
 ![Stars](https://img.shields.io/github/stars/factoryforxps/seo-geo-social-Ai-manager)
 ![Agent Skill](https://img.shields.io/badge/Agent%20Skills-SKILL.md-2ea44f)
+![skills.sh](https://img.shields.io/badge/skills.sh-listed-3b82f6)
 
 ![seo-geo-social-Ai-manager — overseas social matrix, NAP consistency, sameAs entity footprint](assets/cover.jpg)
 
@@ -14,6 +15,40 @@
 > 驱动 **Ego Lite 浏览器**，对海外社媒与外链平台做发现、评估、创建/完善、验证与维护：站外 SEO 外链、GEO 实体一致性（NAP + `sameAs`）、社媒矩阵互链。
 >
 > **Free download · free for your own business · CC BY-NC 4.0**（免费下载、免费自用；非商业转发请署名，商用转售需授权）· 自带确定性脚本（v1.2）· 自动生成离线 HTML 工作台 · 人在环，不自动注册、不绕过验证码。
+
+### 👀 先看效果 / See it in 5 seconds
+
+![offline HTML workbench — 40 platforms, KPIs, progress bar, platform table](assets/dashboard.png)
+
+一个跑完的示例：`40` 个平台清单、主资料 NAP、已验证 / 进行中 / 需人工 / sameAs 候选 6 个 KPI、按状态筛选的 40 行进度表，全部在**一个离线 HTML 文件**里，双击打开。
+
+### 🎯 给谁用 / Who it's for
+
+**做外贸 / B2B 出海的运营和老板**：要铺海外社媒和外链、想让 AI 搜索（ChatGPT / 豆包 / Perplexity）认得自己品牌，又不想把公司名、地址、电话在 40 个平台一个个手动填表的人。
+
+For export / B2B marketers who are tired of typing the same company name, address and phone into 40 platform forms — and want their `sameAs` entity footprint to stay consistent everywhere.
+
+### ⚡ 30 秒装上 / Install in 30 seconds
+
+| 方式 | 怎么做 |
+|---|---|
+| **skills.sh（推荐）** | `npx skills add factoryforxps/seo-geo-social-Ai-manager` |
+| **GitHub 下载** | 右上角 **Code → Download ZIP** → 解压出 `SKILL.md`（zip 顶层就是它）→ 拖进 WorkBuddy / 豆包「上传技能」 |
+| **Release 附件** | [v1.2.0 zip](https://github.com/factoryforxps/seo-geo-social-Ai-manager/releases/latest/download/seo-geo-social-Ai-manager-v1.2.0.zip)（同结构，`python scripts/selftest.py` 13 项自测可先跑） |
+
+装好后直接派活（复制即用）：
+
+> 用社媒矩阵 Skill 先按清单检查 40 个平台的资料完整度，列出哪些能自动处理、哪些需要我人工操作，并生成工作台给我看；先不要批量注册或发布任何内容。
+
+### 🚫 它不做什么 / What it refuses to do
+
+- **不自动注册账号、不绕过验证码**：注册确认与验证码永远由你本人完成
+- **不批量群发、不刷互动**
+- **不承诺**排名 / 收录 / 被 AI 推荐 / 涨粉（平台清单与默认策略核对日期 2026-12-18，执行前以平台最新条款为准）
+
+### 🧩 它怎么运转 / How the pieces fit
+
+`SKILL.md`（AI 做判断与写作）→ **Ego Lite 浏览器**（开网页、填资料）→ `scripts/*.py`（记账、校验、合并 sameAs）→ `dashboard.html`（离线工作台，双击打开、无需联网）
 
 ---
 
